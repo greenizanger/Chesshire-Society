@@ -4,7 +4,7 @@ A browser chess adventure through the secret lodge of the Chesshire Society. Exp
 
 ## Play
 
-Use the GitHub Pages link shown in this repository’s About section. No download or account is needed. Turn on the computer on the title screen and enter **mate** to begin.
+Use the GitHub Pages link shown in this repository’s About section. No download or account is needed. Turn on the computer and explore the study for clues to unlock the lodge.
 
 Hold WASD or the arrow keys, or click the floor to walk. Approach people, doors, and tables to interact. Your saves and settings stay in the browser you play in; they do not transfer between browsers or devices.
 
